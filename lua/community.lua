@@ -12,11 +12,17 @@ return {
   -- git
   { import = "astrocommunity.git.git-blame-nvim" },
 
+  -- test
+  { import = "astrocommunity.test.neotest" },
+
   -- packs
-  { import = "astrocommunity.pack.go" },
+  { import = "astrocommunity.pack.astro" },
+  { import = "astrocommunity.pack.docker" },
+  { import = "astrocommunity.pack.golangci-lint" }, -- includes astrocommunity.pack.go
+  { import = "astrocommunity.pack.oxlint" },
+  { import = "astrocommunity.pack.prettier" },
   { import = "astrocommunity.pack.rust" },
   { import = "astrocommunity.pack.vue" },
-  { import = "astrocommunity.pack.biome" },
   { import = "astrocommunity.pack.eslint" },
   { import = "astrocommunity.pack.html-css" },
   { import = "astrocommunity.pack.typescript" },
@@ -25,5 +31,6 @@ return {
   { import = "astrocommunity.pack.just" },
   { import = "astrocommunity.pack.yaml" },
   { import = "astrocommunity.pack.proto" },
+  { import = "astrocommunity.pack.xml" },
   { import = "astrocommunity.pack.nginx" },
 }
